@@ -1,0 +1,5 @@
+{
+  "name": "AulaInteractiva LAN",
+  "description": "Plataforma interactiva para docentes y alumnos en red local con gamificación en tiempo real.",
+  "requestFramePermissions": []
+}
